@@ -1,0 +1,7 @@
+{
+  "name": "Professional 3D Model Showcase",
+  "description": "A high-end 3D model viewer optimized for Cinema 4D exports, featuring PBR materials, interactive hotspots, and responsive design.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
